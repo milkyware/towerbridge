@@ -1,0 +1,4 @@
+**/CHANGELOG.md
+.github/workflows/*.yml
+AGENTS.md
+tests/TowerBridge.Tests/Samples/*.html

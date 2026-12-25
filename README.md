@@ -20,15 +20,15 @@ Each bridge lift exposes its `date`, `vessel`, `vesselType` (for example `Paddle
 
 ## Docker
 
-``` Bash
+```Bash
 docker run -d -e TOWERBRIDGE__CACHINGEXPIRATION=01:00:00 -p 8080:8080 milkyware/towerbridge:latest
 ```
 
 ## Configuration
 
-|Environment Variable|Type|Default|Description|
-|-|-|-|-|
-|TOWERBRIDGE__CACHINGEXPIRATION|Timespan|01:00:00|How long to cache the bridge lift timetable|
+| Environment Variable           | Type     | Default  | Description                                 |
+| ------------------------------ | -------- | -------- | ------------------------------------------- |
+| TOWERBRIDGE__CACHINGEXPIRATION | Timespan | 01:00:00 | How long to cache the bridge lift timetable |
 
 ## Logging
 

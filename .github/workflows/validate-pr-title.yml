@@ -1,7 +1,9 @@
 name: Validate PR Title
 
-on:
+on: # zizmor: ignore[dangerous-triggers]
   pull_request_target:
+
+permissions: {}
 
 jobs:
   validate:
@@ -17,4 +19,4 @@ jobs:
           persist-credentials: false
 
       - name: Validate PR Title
-        uses: ./.github/actions/validate-pr-title
+        uses: $/.github/actions/validate-pr-title

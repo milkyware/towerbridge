@@ -38,14 +38,14 @@ runs:
         delete: true
 
     - name: Label PR Type
-      uses: ./.github/actions/label-pr
+      uses: $/.github/actions/label-pr
       if: ${{ steps.semantic-pr.outputs.type != '' }}
       with:
         label: ${{ steps.semantic-pr.outputs.type }}
         token: ${{ inputs.token || github.token }}
 
     - name: Toggle Invalid Label
-      uses: ./.github/actions/label-pr
+      uses: $/.github/actions/label-pr
       if: always()
       with:
         label: "invalid-pr-title"

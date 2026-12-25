@@ -7,11 +7,7 @@
     "helpers:pinGitHubActionDigestsToSemver",
     "security:openssf-scorecard"
   ],
-  "labels": [
-    "dependencies",
-    "{{manager}}",
-    "{{updateType}}"
-  ],
+  "labels": ["dependencies", "{{manager}}", "{{updateType}}"],
   "automergeStrategy": "squash",
   "minimumReleaseAge": "7",
   "separateMajorMinor": true,
