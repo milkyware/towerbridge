@@ -17,7 +17,7 @@ function ConvertTo-LiftDate {
     throw "Unparsable date '$Value'"
 }
 
-Write-Host 'Waiting for API to become ready...'
+Write-Output 'Waiting for API to become ready...'
 $ready = $false
 for ($i = 0; $i -lt 60; $i++) {
     try {
@@ -69,4 +69,4 @@ if ($withDirection -eq 0) {
 $upcoming = @($dates | Where-Object { $_ -ge (Get-Date).ToUniversalTime().AddHours(-12) }).Count
 if ($upcoming -eq 0) { Write-Warning 'No upcoming lifts -- timetable may be empty or dates stale' }
 
-Write-Host "OK: $($lifts.Count) lifts parsed, $withDirection with a direction, $upcoming upcoming."
+Write-Output "OK: $($lifts.Count) lifts parsed, $withDirection with a direction, $upcoming upcoming."

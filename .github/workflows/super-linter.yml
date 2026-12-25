@@ -1,0 +1,37 @@
+name: Super Linter
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  packages: read
+  pull-requests: write
+  statuses: write
+
+jobs:
+  job:
+    if: ${{ !startsWith(github.head_ref, 'renovate/') && !startsWith(github.head_ref, 'release-please--') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Run Super Linter
+        uses: super-linter/super-linter@2da136927bd4a73596db63044b504547c62cb854 # v9.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTIONS_CONFIG_FILE: actionlint.yaml
+          GITHUB_ACTIONS_ZIZMOR_CONFIG_FILE: zizmor.yml
+          MARKDOWN_CONFIG_FILE: .markdownlint.yml
+          LINTER_RULES_PATH: . # Read linter config from root to allow running tools directly
+          SAVE_SUPER_LINTER_SUMMARY: true
+          VALIDATE_ALL_CODEBASE: ${{ github.event_name != 'pull_request' }}
+          VALIDATE_BIOME_FORMAT: false
+          VALIDATE_JSCPD: false
+          ZIZMOR_OFFLINE: true
