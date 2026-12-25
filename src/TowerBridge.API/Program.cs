@@ -14,9 +14,28 @@ using System.Text.Json.Serialization;
 using System.Threading.Tasks;
 using TowerBridge.API.Services;
 
+if (args.Contains("--healthcheck", StringComparer.OrdinalIgnoreCase))
+{
+    var port = (Environment.GetEnvironmentVariable("ASPNETCORE_HTTP_PORTS") ?? "8080")
+        .Split(';', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
+        .FirstOrDefault() ?? "8080";
+
+    using var client = new HttpClient { Timeout = TimeSpan.FromSeconds(3) };
+    try
+    {
+        using var response = await client.GetAsync($"http://127.0.0.1:{port}/health");
+        return response.IsSuccessStatusCode ? 0 : 1;
+    }
+    catch
+    {
+        return 1;
+    }
+}
+
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.ConfigureHttpJsonOptions(options =>
     options.SerializerOptions.Converters.Add(new JsonStringEnumConverter()));
+builder.Services.AddHealthChecks();
 builder.Services.AddTowerBridgeService(builder.Configuration.GetSection("TowerBridge").Bind);
 builder.Services.AddOpenApi(options =>
 {
@@ -33,6 +52,7 @@ builder.Services.AddOpenApi(options =>
 var app = builder.Build();
 app.MapOpenApi();
 app.MapScalarApiReference();
+app.MapHealthChecks("/health");
 
 app.MapGet("/api/bridgelifts", async (ITowerBridgeService service) =>
 {
@@ -49,3 +69,4 @@ app.MapGet("/api/bridgelifts/today", async (ITowerBridgeService service) =>
 }).WithTags("BridgeLifts");
 
 app.Run();
+return 0;

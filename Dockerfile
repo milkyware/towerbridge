@@ -42,12 +42,13 @@ RUN dotnet publish src/TowerBridge.API/TowerBridge.API.csproj \
         --nologo && \
     mkdir -p /logs
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:cae5b962bfb786606def03d250c6a645cc98839095c89e806e4bd8978a68115b AS final
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:d423e62cc92855b5bfcd0ddde7d03d11731d5e689ec82f7e93a1756302a400a8 AS final
 WORKDIR /app
 COPY --from=publish --chown=$APP_UID:$APP_UID /app/publish .
 COPY --from=publish --chown=$APP_UID:$APP_UID /logs /logs
 ENV TZ=UTC
 EXPOSE 8080
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 CMD ["dotnet", "TowerBridge.API.dll", "--healthcheck"]
 VOLUME ["/logs"]
 USER $APP_UID
 ARG REVISION
