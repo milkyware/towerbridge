@@ -1,5 +1,36 @@
 # Changelog
 
+## [3.1.2](https://github.com/milkyware/towerbridge/compare/v3.1.1...v3.1.2) (2026-12-25)
+
+
+### 🩹 Fixes
+
+* remediate Trivy security findings ([#169](https://github.com/milkyware/towerbridge/issues/169)) ([@milkyware](https://github.com/milkyware)) ([d43faeb](https://github.com/milkyware/towerbridge/commit/d43faeb965828fcbdee2a4eb61cbce9b97ef3591))
+
+
+### 🧹 Maintenance
+
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.3 ([#148](https://github.com/milkyware/towerbridge/issues/148)) ([@renovate](https://github.com/renovate)[bot]) ([56ca748](https://github.com/milkyware/towerbridge/commit/56ca748bf7fa42c33a0f4bf777b5e437db64b481))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.4 ([#151](https://github.com/milkyware/towerbridge/issues/151)) ([@renovate](https://github.com/renovate)[bot]) ([ea5496a](https://github.com/milkyware/towerbridge/commit/ea5496a85044eaf6729c1642bb38e12c6d9598f4))
+* **deps:** update dependency htmlagilitypack to 1.13.2 ([#165](https://github.com/milkyware/towerbridge/issues/165)) ([@renovate](https://github.com/renovate)[bot]) ([5389848](https://github.com/milkyware/towerbridge/commit/5389848c1df151efe80c8d27c00e40552dce84dc))
+* **deps:** update dependency microsoft.aspnetcore.openapi to 10.0.16 ([#157](https://github.com/milkyware/towerbridge/issues/157)) ([@renovate](https://github.com/renovate)[bot]) ([d3124c6](https://github.com/milkyware/towerbridge/commit/d3124c60a8ccd0670ec287deffd3869015654355))
+* **deps:** update dependency microsoft.net.test.sdk to 18.13.0 ([#163](https://github.com/milkyware/towerbridge/issues/163)) ([@renovate](https://github.com/renovate)[bot]) ([c363fe4](https://github.com/milkyware/towerbridge/commit/c363fe4f1a5a98fe7e187d4ed8c64b9bc78db4b5))
+* **deps:** update dependency nunit3testadapter to 6.4.0 ([#164](https://github.com/milkyware/towerbridge/issues/164)) ([@renovate](https://github.com/renovate)[bot]) ([3953378](https://github.com/milkyware/towerbridge/commit/395337868824f0ed79ee9e75b7e55a755ad70c28))
+* **deps:** update dependency scalar.aspnetcore to 3.2.0 ([#150](https://github.com/milkyware/towerbridge/issues/150)) ([@renovate](https://github.com/renovate)[bot]) ([18c0db6](https://github.com/milkyware/towerbridge/commit/18c0db6e87fc76ef729d79596dbb6c70d22ecbcc))
+* **deps:** update dependency scalar.aspnetcore to 3.2.1 ([#152](https://github.com/milkyware/towerbridge/issues/152)) ([@renovate](https://github.com/renovate)[bot]) ([62fe35b](https://github.com/milkyware/towerbridge/commit/62fe35b5617998407fbd3d8d84adf3977d1fc27d))
+* **deps:** update dependency scalar.aspnetcore to 3.3.0 ([#154](https://github.com/milkyware/towerbridge/issues/154)) ([@renovate](https://github.com/renovate)[bot]) ([f4c8179](https://github.com/milkyware/towerbridge/commit/f4c8179d9fbeed04a0001b921c47436f1f5d27c4))
+* **deps:** update dependency scalar.aspnetcore to 3.4.0 ([#155](https://github.com/milkyware/towerbridge/issues/155)) ([@renovate](https://github.com/renovate)[bot]) ([48998e8](https://github.com/milkyware/towerbridge/commit/48998e8da75ee185d14fc9cf80283234a5136b9a))
+* **deps:** update dependency scalar.aspnetcore to 3.6.0 ([#166](https://github.com/milkyware/towerbridge/issues/166)) ([@renovate](https://github.com/renovate)[bot]) ([b919bb0](https://github.com/milkyware/towerbridge/commit/b919bb0fc1f5e2545e3e8c200707deeba0f9ab6b))
+* **deps:** update dependency serilog.aspnetcore to 11.0.1 ([#159](https://github.com/milkyware/towerbridge/issues/159)) ([@renovate](https://github.com/renovate)[bot]) ([2a65e2b](https://github.com/milkyware/towerbridge/commit/2a65e2b4f35d67cd62d01141d4219ec1d2cabfcd))
+* **deps:** update dependency serilog.settings.configuration to 11.0.1 ([#160](https://github.com/milkyware/towerbridge/issues/160)) ([@renovate](https://github.com/renovate)[bot]) ([9877f5b](https://github.com/milkyware/towerbridge/commit/9877f5b453cc884e7f6f818330a3b4f91867a57d))
+* **deps:** update dependency serilog.sinks.console to 6.1.2 ([#161](https://github.com/milkyware/towerbridge/issues/161)) ([@renovate](https://github.com/renovate)[bot]) ([e460364](https://github.com/milkyware/towerbridge/commit/e46036473f95e12c09f0d72abd8f71b6a1f05668))
+* **deps:** update dependency serilog.sinks.file to v8 ([#167](https://github.com/milkyware/towerbridge/issues/167)) ([@renovate](https://github.com/renovate)[bot]) ([c15c1aa](https://github.com/milkyware/towerbridge/commit/c15c1aa0f9d26096f43d46c08f4542763b3c1743))
+* **deps:** update dependency serilog.sinks.seq to 9.2.0 ([#153](https://github.com/milkyware/towerbridge/issues/153)) ([@renovate](https://github.com/renovate)[bot]) ([a8a2659](https://github.com/milkyware/towerbridge/commit/a8a2659fa481d116ba620a2991d8284dbadf0815))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#162](https://github.com/milkyware/towerbridge/issues/162)) ([@renovate](https://github.com/renovate)[bot]) ([2ec2080](https://github.com/milkyware/towerbridge/commit/2ec2080675baee23c464e9c9a35579037b6c0374))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#168](https://github.com/milkyware/towerbridge/issues/168)) ([@renovate](https://github.com/renovate)[bot]) ([24ff00b](https://github.com/milkyware/towerbridge/commit/24ff00b10821299156050e823669a3cfba6b8496))
+* onboard Super Linter ([#170](https://github.com/milkyware/towerbridge/issues/170)) ([@milkyware](https://github.com/milkyware)) ([ff75d57](https://github.com/milkyware/towerbridge/commit/ff75d572f0983a0a98ba3c774019cc5e22ea273e))
+* Update Release Please action version in workflow ([#158](https://github.com/milkyware/towerbridge/issues/158)) ([@milkyware](https://github.com/milkyware)) ([3a66ef1](https://github.com/milkyware/towerbridge/commit/3a66ef127e4b0c4e188b46a70d0650cb9c7ee422))
+
 ## [3.1.1](https://github.com/milkyware/towerbridge/compare/v3.1.0...v3.1.1) (2026-11-20)
 
 
