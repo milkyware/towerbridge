@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.1.3](https://github.com/milkyware/towerbridge/compare/v3.1.2...v3.1.3) (2026-12-31)
+
+
+### 🏗️ Build & Automation
+
+* swap `validate-pr-title` to use pr trigger ([@milkyware](https://github.com/milkyware)) ([20c7c94](https://github.com/milkyware/towerbridge/commit/20c7c94670976aeefb2a635d1a375cced4c2abaa))
+* use pull_request trigger for validate-pr-title ([#172](https://github.com/milkyware/towerbridge/issues/172)) ([@milkyware](https://github.com/milkyware)) ([20c7c94](https://github.com/milkyware/towerbridge/commit/20c7c94670976aeefb2a635d1a375cced4c2abaa))
+
+
+### 🧹 Maintenance
+
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.5 ([#171](https://github.com/milkyware/towerbridge/issues/171)) ([@renovate](https://github.com/renovate)[bot]) ([93213ee](https://github.com/milkyware/towerbridge/commit/93213ee33834709fc93bf6c20aa21ef426b3f832))
+* **deps:** update dependency nunit to 5.1.0 ([#177](https://github.com/milkyware/towerbridge/issues/177)) ([@renovate](https://github.com/renovate)[bot]) ([f38c30f](https://github.com/milkyware/towerbridge/commit/f38c30faf783f8030b6f65c639c1dd0a6ebf7c7b))
+* **deps:** update peter-evans/dockerhub-description action to v5.0.1 ([#175](https://github.com/milkyware/towerbridge/issues/175)) ([@renovate](https://github.com/renovate)[bot]) ([0a304c7](https://github.com/milkyware/towerbridge/commit/0a304c7eff0eee1c38c2cfc816ecc57cb50e8f3f))
+
 ## [3.1.2](https://github.com/milkyware/towerbridge/compare/v3.1.1...v3.1.2) (2026-12-25)
 
 
